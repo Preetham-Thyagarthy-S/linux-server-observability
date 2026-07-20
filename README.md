@@ -68,11 +68,16 @@ Grafana Dashboard
 ## 📷 Screenshots
 
 Add screenshots of:
-- Grafana Dashboard
+- Grafana
+<img width="1357" height="686" alt="g1" src="https://github.com/user-attachments/assets/a0a3b88b-6e08-46fe-86e7-154b46fe00eb" />
+<img width="1295" height="685" alt="g3" src="https://github.com/user-attachments/assets/24999af1-b0c8-4aa3-a92b-a7f5a51f0fce" />
+<img width="1346" height="630" alt="g4" src="https://github.com/user-attachments/assets/281ada1e-8196-4f97-aa7a-013b7161be77" />
+<img width="1362" height="641" alt="g5" src="https://github.com/user-attachments/assets/4b617708-3838-4d24-8a74-0dfc4f518100" />
+<img width="1364" height="682" alt="g7" src="https://github.com/user-attachments/assets/7ff3efc2-bbf2-4d97-96f7-afab9ff010c2" />
 
-- Prometheus Targets
-
-- Prometheus UI
+- Prometheus
+<img width="1363" height="638" alt="p1" src="https://github.com/user-attachments/assets/ea830500-7dde-42bd-86ef-2bfcb6f218ec" />
+<img width="1364" height="642" alt="p2" src="https://github.com/user-attachments/assets/f5222dfd-0590-4088-84ff-d2d79af46cb5" />
 
 ---
 
